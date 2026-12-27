@@ -1,0 +1,104 @@
+# ==========================================================================================
+# GOJO'S HACKER STARSHIP THEME (Matrix green, Kali-style two-line prompt)
+# ------------------------------------------------------------------------------------------
+# Looks like:
+#   ┌──(gojo@PC)-[…/Projects/my-app]  main [?] 🐍 3.12 took 3s [21:45:09]
+#   └─❯
+#
+# Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste can't break them).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "matrix"
+
+# Line 1: ┌──(user@host)-[folder] git python node rust duration time
+# Line 2: └─❯
+# ''' = literal string: backslashes are passed to Starship as-is.
+# \( \) \[ \] = print these brackets as plain text (they are special characters in formats).
+format = '''
+[┌──\(](neon)$username[@](dim)$hostname[\)-\[](neon)$directory[\]](neon)$git_branch$git_status$python$nodejs$rust$cmd_duration$time
+[└─](neon)$character'''
+
+# ------------------------------------------------------------------------------------------
+# Colours: name them once here, use the names everywhere below
+# ------------------------------------------------------------------------------------------
+[palettes.matrix]
+neon  = "#00ff41"   # Matrix code green
+dim   = "#008f11"   # darker green
+ghost = "#3b6e3b"   # very dark green (for quiet text)
+cyan  = "#00e5ff"
+amber = "#ffb000"
+alert = "#ff3131"
+
+# ------------------------------------------------------------------------------------------
+# Who & where
+# ------------------------------------------------------------------------------------------
+[username]
+show_always = true                     # show it locally too, not only over SSH
+style_user = "bold neon"
+style_root = "bold alert"              # admin/root shows up in red
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold dim"
+format = "[$hostname]($style)"
+
+[directory]
+style = "bold cyan"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uf023"                  # lock icon
+read_only_style = "alert"
+format = "[$path]($style)[$read_only]($read_only_style)"
+
+# ------------------------------------------------------------------------------------------
+# Git
+# ------------------------------------------------------------------------------------------
+[git_branch]
+symbol = "\ue0a0 "                     # branch icon
+style = "bold neon"
+format = " [$symbol$branch]($style)"
+
+[git_status]
+style = "bold amber"
+format = '( [\[$all_status$ahead_behind\]]($style))'
+
+# ------------------------------------------------------------------------------------------
+# Languages (only shown inside matching projects)
+# ------------------------------------------------------------------------------------------
+[python]
+symbol = "\ue73c "                     # Python logo
+style = "bold amber"
+format = ' [$symbol$version( \($virtualenv\))]($style)'
+
+[nodejs]
+symbol = "\ue718 "                     # Node.js logo
+style = "bold neon"
+format = " [$symbol$version]($style)"
+
+[rust]
+symbol = "\ue7a8 "                     # Rust logo
+style = "bold alert"
+format = " [$symbol$version]($style)"
+
+# ------------------------------------------------------------------------------------------
+# Extras
+# ------------------------------------------------------------------------------------------
+[cmd_duration]
+min_time = 2000                        # only for commands longer than 2 s
+style = "bold amber"
+format = " [took $duration]($style)"
+
+[time]
+disabled = false
+time_format = "%H:%M:%S"
+style = "ghost"
+format = " [\\[$time\\]]($style)"
+
+[character]
+success_symbol = "[❯](bold neon)"      # last command worked
+error_symbol = "[✗](bold alert)"       # last command failed

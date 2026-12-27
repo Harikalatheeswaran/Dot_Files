@@ -1,0 +1,80 @@
+# ==========================================
+# Gojo's STARSHIP CONFIGURATION
+# ==========================================
+
+# Add a blank line before the prompt
+add_newline = true
+
+# Prompt layout (order of the pieces)
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$cmd_duration\
+$line_break\
+$character"""
+
+# ------------------------------------------
+# Directory
+# ------------------------------------------
+[directory]
+style = "bold cyan"
+truncation_length = 3
+truncation_symbol = "…/"
+
+# ------------------------------------------
+# Git Branch
+# ------------------------------------------
+[git_branch]
+symbol = "🌿 "
+style = "bold purple"
+format = "[$symbol$branch]($style) "
+
+# ------------------------------------------
+# Git Status
+# ------------------------------------------
+[git_status]
+style = "bold yellow"
+format = '([$all_status$ahead_behind]($style) )'
+
+# ------------------------------------------
+# Python
+# ------------------------------------------
+[python]
+symbol = "🐍 "
+style = "bold green"
+format = '[$symbol$version( \($virtualenv\))]($style) '
+
+# ------------------------------------------
+# Node.js
+# ------------------------------------------
+[nodejs]
+symbol = "⬢ "
+style = "bold green"
+format = '[$symbol$version]($style) '
+
+# ------------------------------------------
+# Rust
+# ------------------------------------------
+[rust]
+symbol = "🦀 "
+style = "bold red"
+format = '[$symbol$version]($style) '
+
+# ------------------------------------------
+# Command Duration
+# ------------------------------------------
+[cmd_duration]
+#min_time = 2000
+min_time = 69
+format = "⏱ [$duration]($style) "
+
+# ------------------------------------------
+# Prompt Character
+# ------------------------------------------
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"

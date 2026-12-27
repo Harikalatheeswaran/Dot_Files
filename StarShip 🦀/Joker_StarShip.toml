@@ -1,0 +1,107 @@
+# ==========================================================================================
+# GOJO'S JOKER STARSHIP THEME (neon green + neon purple on dark, Kali-style two-line prompt)
+# ------------------------------------------------------------------------------------------
+# Looks like:
+#   ┌──(gojo@PC)-[…/Projects/my-app]  main [?]  v3.12.0 took 3s [21:45:09]
+#   └─❯
+#
+# Colours come from the "Joker" theme of the AUTT web UI.
+# Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste can't break them).
+# Install: copy this file to ~/.config/starship.toml, or paste its contents into that file
+# (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "joker"
+
+# Line 1: ┌──(user@host)-[folder] git python node rust duration time
+# Line 2: └─❯
+# ''' = literal string: backslashes are passed to Starship as-is.
+# \( \) \[ \] = print these brackets as plain text (they are special characters in formats).
+format = '''
+[┌──\(](neon)$username[@](cyan)$hostname[\)-\[](neon)$directory[\]](neon)$git_branch$git_status$python$nodejs$rust$cmd_duration$time
+[└─](neon)$character'''
+
+# ------------------------------------------------------------------------------------------
+# Colours: name them once here, use the names everywhere below
+# ------------------------------------------------------------------------------------------
+[palettes.joker]
+neon   = "#39FF14"   # neon green: frame, prompt arrow, things you act on
+purple = "#9D00FF"   # neon purple: the Joker's suit
+cyan   = "#00E5FF"   # neon cyan: "@" and folder (alternatives: neon blue "#00BFFF", VS Code blue "#3794FF")
+lilac  = "#B7A9CC"   # muted lilac
+smoke  = "#A08FBA"   # quiet text (clock)
+pink   = "#FF5C77"   # warnings / changes
+alert  = "#FF2E4D"   # errors / root
+
+# ------------------------------------------------------------------------------------------
+# Who & where
+# ------------------------------------------------------------------------------------------
+[username]
+show_always = true                     # show it locally too, not only over SSH
+style_user = "bold neon"
+style_root = "bold alert"              # admin/root shows up in red
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold purple"
+format = "[$hostname]($style)"
+
+[directory]
+style = "bold cyan"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uf023"                  # lock icon
+read_only_style = "alert"
+format = "[$path]($style)[$read_only]($read_only_style)"
+
+# ------------------------------------------------------------------------------------------
+# Git
+# ------------------------------------------------------------------------------------------
+[git_branch]
+symbol = "\ue0a0 "                     # branch icon
+style = "bold purple"
+format = " [$symbol$branch]($style)"
+
+[git_status]
+style = "bold pink"
+format = '( [\[$all_status$ahead_behind\]]($style))'
+
+# ------------------------------------------------------------------------------------------
+# Languages (only shown inside matching projects)
+# ------------------------------------------------------------------------------------------
+[python]
+symbol = "\ue73c "                     # Python logo
+style = "bold lilac"
+format = ' [$symbol$version( \($virtualenv\))]($style)'
+
+[nodejs]
+symbol = "\ue718 "                     # Node.js logo
+style = "bold neon"
+format = " [$symbol$version]($style)"
+
+[rust]
+symbol = "\ue7a8 "                     # Rust logo
+style = "bold alert"
+format = " [$symbol$version]($style)"
+
+# ------------------------------------------------------------------------------------------
+# Extras
+# ------------------------------------------------------------------------------------------
+[cmd_duration]
+min_time = 2000                        # only for commands longer than 2 s
+style = "bold pink"
+format = " [took $duration]($style)"
+
+[time]
+disabled = false
+time_format = "%H:%M:%S"
+style = "smoke"
+format = " [\\[$time\\]]($style)"
+
+[character]
+success_symbol = "[❯](bold neon)"      # last command worked
+error_symbol = "[✗](bold alert)"       # last command failed

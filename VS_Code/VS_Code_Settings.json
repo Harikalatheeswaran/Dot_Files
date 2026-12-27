@@ -1,0 +1,190 @@
+// ==========================================================================================
+// VS Code user settings (portable copy)
+// ------------------------------------------------------------------------------------------
+// Where to use it (Windows): %APPDATA%\Code\User\settings.json
+// Copy the settings you want into that file. VS Code accepts the comments in this JSONC file.
+//
+// Required extensions:
+//   - Aura Theme          -> "Aura Dark" colour theme
+//   - vscode-icons        -> file icon theme
+//   - Draw.io Integration -> hediet.vscode-drawio.* settings
+//
+// Required font: JetBrainsMono Nerd Font (https://www.nerdfonts.com/font-downloads)
+//
+// Machine-specific entries are left out on purpose:
+// sandbox file paths, credential env vars and empty placeholders.
+// ==========================================================================================
+{
+    // __________________________________________________________________________________________
+    // Theme
+    // __________________________________________________________________________________________
+    "workbench.colorTheme": "Aura Dark",
+    "workbench.iconTheme": "vscode-icons",
+
+    // Color overrides on top of the theme (pure black editor with cyan/blue accents)
+    "workbench.colorCustomizations": {
+        // __________________________________________________________________________________________
+        // Font color & editor tokens
+        // __________________________________________________________________________________________
+        "editor.foreground": "#ffffffbd", // Main font color (slightly transparent white)
+        "editorCursor.foreground": "#0584fc", // Blue caret
+        "editorLineNumber.activeForeground": "#07bff7", // Line number of the current line
+
+        // __________________________________________________________________________________________
+        // Breadcrumbs (path bar above the editor)
+        // __________________________________________________________________________________________
+        "breadcrumbs.icons": true,
+        "breadcrumbs.filePath": "on",
+        "breadcrumbs.showArrays": true,
+        "breadcrumb.background": "#151515",
+        "breadcrumb.foreground": "#9bff7a7c", // Faded green
+        "breadcrumb.focusForeground": "#d651e7f8", // Purple on focus
+        "breadcrumb.activeSelectionForeground": "#1ab8e0",
+        "breadcrumbPicker.background": "#252526",
+
+        // __________________________________________________________________________________________
+        // Side bar & lists (Explorer, Search, etc.)
+        // __________________________________________________________________________________________
+        "sideBar.background": "#111",
+        "sideBar.foreground": "#D4D4D4",
+        "sideBarTitle.border": "#21add7", // Border below the side bar heading
+        "sideBarTitle.foreground": "#43ddf1", // Side bar heading text
+        // "sideBarTitle.foreground": "#45ff16",          // Alternative: neon green heading
+        // "sideBarSectionHeader.foreground": "#00990d",
+        "list.hoverBackground": "#151515",
+        "list.hoverForeground": "#2acc21", // Green text on hover
+        "list.activeSelectionBackground": "#35204F", // Purple selected item
+        "list.activeSelectionForeground": "#FFFFFF",
+        "list.inactiveSelectionBackground": "#141c21",
+        "list.inactiveSelectionForeground": "#09b4d6",
+        "list.focusOutline": "#BD93F9",
+
+        // __________________________________________________________________________________________
+        // Editor background & highlights
+        // __________________________________________________________________________________________
+        "editor.background": "#000000", // Pure black editor
+        "editorGutter.background": "#000d18", // Very dark blue gutter
+        "editor.lineHighlightBackground": "#021820", // Current line highlight
+        "editor.selectionHighlightBorder": "#303030",
+        // Optional extras (uncomment to try):
+        // "editor.selectionBackground": "#0afabe",
+        // "editor.hoverHighlightBackground": "#7700ff",
+        // "editor.wordHighlightBackground": "#ff0000",
+        // "editor.wordHighlightBorder": "#2e7a73",
+        // "editor.lineHighlightBorder": "#ff0000",
+
+        // __________________________________________________________________________________________
+        // Markdown preview
+        // __________________________________________________________________________________________
+        "textLink.foreground": "#2badf8", // Links
+        "textLink.activeForeground": "#da5df3", // Links on hover/active
+        "textPreformat.foreground": "#05fc11ce", // Inline code text (green)
+        "textPreformat.background": "#867f893e", // Inline code background
+
+        // __________________________________________________________________________________________
+        // Tabs, status bar & activity bar
+        // __________________________________________________________________________________________
+        "statusBar.background": "#012847",
+        "tab.activeBackground": "#01203a",
+        "tab.activeForeground": "#02cafc",
+        "tab.inactiveBackground": "#1f1f1f",
+        "tab.inactiveForeground": "#0093c0",
+        "activityBar.background": "#060606",
+
+        // __________________________________________________________________________________________
+        // Integrated terminal
+        // __________________________________________________________________________________________
+        "terminal.background": "#000000",
+        "terminal.foreground": "#18bdf0",
+        "terminalCursor.foreground": "#0aa5c0",
+        // "terminalCursor.background": "#c806f8",
+
+        // __________________________________________________________________________________________
+        // Scrollbars
+        // __________________________________________________________________________________________
+        "scrollbar.shadow": "#02faeea9", // Subtle glow behind the scrollbar
+        "scrollbarSlider.background": "#02cafc4d", // Thumb: idle
+        "scrollbarSlider.hoverBackground": "#02cafc80", // Thumb: mouse hover
+        "scrollbarSlider.activeBackground": "#e100ff70" // Thumb: being dragged
+        // "scrollbar.background": "#333333cc",
+        // "editorOverviewRuler.background": "#ff008c27",
+        // "notebook.cellEditorBackground": "#141414"
+    },
+
+    // __________________________________________________________________________________________
+    // Fonts (Nerd Fonts, needed for the Starship prompt icons in the terminal)
+    // __________________________________________________________________________________________
+    // "Mono" variant = icons are one character wide, so the prompt stays aligned.
+    // Both names are listed: the full family name and the short Windows name.
+    "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font Mono', 'JetBrainsMono NFM', monospace",
+    // Alternative Nerd Font:
+    // "terminal.integrated.fontFamily": "'CodeNewRoman Nerd Font Mono', monospace",
+
+    // __________________________________________________________________________________________
+    // Font sizes (kept at 15 everywhere for consistency)
+    // __________________________________________________________________________________________
+    "editor.fontSize": 15,
+    "markdown.preview.fontSize": 15,
+    "terminal.integrated.fontSize": 15,
+    "debug.console.fontSize": 15,
+    "editor.fontLigatures": true,
+
+    // __________________________________________________________________________________________
+    // Editor behavior & appearance
+    // __________________________________________________________________________________________
+    "editor.cursorSmoothCaretAnimation": "on", // Smooth caret movement
+    "editor.guides.bracketPairs": true, // Vertical guides for bracket pairs
+    "editor.largeFileOptimizations": false, // Keep full features on large files
+
+    // __________________________________________________________________________________________
+    // Python
+    // __________________________________________________________________________________________
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "python.analysis.typeCheckingMode": "standard",
+
+    // __________________________________________________________________________________________
+    // Markdown & notebooks
+    // __________________________________________________________________________________________
+    "notebook.output.textLineLimit": 36,
+    "notebook.output.wordWrap": true,
+    "markdown.preview.scrollEditorWithPreview": false, // Scroll editor and preview independently
+    "markdown.preview.scrollPreviewWithEditor": false,
+
+    // __________________________________________________________________________________________
+    // Terminal
+    // __________________________________________________________________________________________
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.cursorWidth": 1.8,
+    "terminal.integrated.drawBoldTextInBrightColors": false,
+
+    // __________________________________________________________________________________________
+    // Workbench
+    // __________________________________________________________________________________________
+    "workbench.editorAssociations": {
+        "*.dl3": "default" // Open .dl3 files with the default text editor
+    },
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+
+    // __________________________________________________________________________________________
+    // Security & Jupyter
+    // __________________________________________________________________________________________
+    "security.workspace.trust.untrustedFiles": "prompt",
+    "jupyter.askForKernelRestart": true,
+
+    // __________________________________________________________________________________________
+    // Chat & Copilot
+    // __________________________________________________________________________________________
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.chat.switchAgent.enabled": true,
+    "chat.viewSessions.orientation": "stacked",
+    "chat.mcp.autostart": "never", // Start MCP servers manually
+    "chat.editor.workingSet.enabled": false,
+    "claudeCode.preferredLocation": "panel",
+
+    // __________________________________________________________________________________________
+    // Draw.io
+    // __________________________________________________________________________________________
+    "hediet.vscode-drawio.resizeImages": null
+}
