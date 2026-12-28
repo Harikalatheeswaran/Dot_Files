@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802.0" height="394.0" viewBox="0 0 802.0 394.0" role="img" aria-label="Catppuccin_Minimal.toml  -  four flavours, one line to switch">
+<clipPath id="r"><rect width="802.0" height="394.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="802.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="401.0" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">Catppuccin_Minimal.toml  -  four flavours, one line to switch</text>
+<rect x="0" y="30" width="802.0" height="91.0" fill="#1e1e2e"/>
+<text x="14" y="58" fill="#7e839b" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_mocha&quot;</text>
+<text x="14.0" y="80.0" fill="#89b4fa" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="180.5" cy="75.5" r="3.2" fill="#9399b2"/>
+<text x="194.0" y="80.0" fill="#9399b2" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="239.0" y="80.0" fill="#fab387" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<text x="383.0" y="80.0" fill="#9399b2" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="455.0" y="80.0" fill="#9399b2" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="14.0" y="101.0" fill="#cba6f7" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="101.0" fill="#cdd6f4" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="121.0" width="802.0" height="91.0" fill="#24273a"/>
+<text x="14" y="149.0" fill="#7f86a1" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_macchiato&quot;</text>
+<text x="14.0" y="171.0" fill="#8aadf4" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="180.5" cy="166.5" r="3.2" fill="#939ab7"/>
+<text x="194.0" y="171.0" fill="#939ab7" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="239.0" y="171.0" fill="#f5a97f" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<text x="383.0" y="171.0" fill="#939ab7" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="455.0" y="171.0" fill="#939ab7" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="14.0" y="192.0" fill="#c6a0f6" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="192.0" fill="#cad3f5" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="212.0" width="802.0" height="91.0" fill="#303446"/>
+<text x="14" y="240.0" fill="#828aa6" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_frappe&quot;</text>
+<text x="14.0" y="262.0" fill="#8caaee" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="180.5" cy="257.5" r="3.2" fill="#949cbb"/>
+<text x="194.0" y="262.0" fill="#949cbb" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="239.0" y="262.0" fill="#ef9f76" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<text x="383.0" y="262.0" fill="#949cbb" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="455.0" y="262.0" fill="#949cbb" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="14.0" y="283.0" fill="#ca9ee6" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="283.0" fill="#c6d0f5" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="303.0" width="802.0" height="91.0" fill="#eff1f5"/>
+<text x="14" y="331.0" fill="#9598a8" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_latte&quot;</text>
+<text x="14.0" y="353.0" fill="#1e66f5" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="180.5" cy="348.5" r="3.2" fill="#5c5f77"/>
+<text x="194.0" y="353.0" fill="#5c5f77" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="239.0" y="353.0" fill="#a8420a" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<text x="383.0" y="353.0" fill="#5c5f77" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="455.0" y="353.0" fill="#5c5f77" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="14.0" y="374.0" fill="#8839ef" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="374.0" fill="#4c4f69" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+</g></svg>

@@ -1,0 +1,111 @@
+# ==========================================================================================
+# INFO BAR (a full-width status bar above the line you type on, Nord colours)
+# ------------------------------------------------------------------------------------------
+# Looks like (colours not shown here):
+#   ╭─ ~\Projects\my-app  main !1 +1 ?1 ─────────────────── py 3.12 · node 22 · 4s · 14:32 ─╮
+#   ╰─❯
+#
+#   - left side: WHERE you are (folder + git); right side: WHAT is running (languages,
+#     last command time, clock); a line of ─ joins them and always reaches the window edge
+#   - the clock is a free "timestamp" for every command (handy when you look back later)
+#   - resize the window and the next prompt re-fits it (it never wraps)
+#
+# Needs: a Nerd Font for the git branch icon only (U+E0A0). Box lines come from the font.
+# Idea: Kali/Parrot-style box prompt + Starship's $fill (right_format does NOT work in PowerShell).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "nord"
+
+# The two dashes at the very end make the bar close like a box. If your terminal wraps the
+# first line when the window is exactly full, delete the final `[ ─╮](frame)`.
+format = '''
+[╭─ ](frame)$directory$git_branch$git_status$fill $python$nodejs$rust$cmd_duration$status$time[ ─╮](frame)
+[╰─](frame)$character'''
+
+continuation_prompt = "[∙](frame) "
+
+[palettes.nord]
+# Nord colours; purple, orange and red are lightened a little so they reach 4.5:1 contrast on the Nord background
+frame  = "#6B7A99"      # the lines (decoration)
+text   = "#D8DEE9"
+folder = "#88C0D0"      # frost cyan
+branch = "#C3A0BD"      # purple
+dirty  = "#DC9A82"      # orange
+lang   = "#A3BE8C"      # green
+slow   = "#EBCB8B"      # yellow
+bad    = "#E58D96"      # red
+clock  = "#E5E9F0"
+
+[directory]
+style = "bold folder"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " ro"
+read_only_style = "bad"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = "\ue0a0 "
+style = "branch"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "dirty"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↑${ahead_count}↓${behind_count} "
+untracked = "?${count} "
+stashed = "≡${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "✗${count} "
+
+# Right side: each item ends with " · " and the clock (always shown) closes the chain.
+[python]
+style = "lang"
+version_format = "${major}.${minor}"
+format = '[py $version( \($virtualenv\))]($style)[ · ](frame)'
+
+[nodejs]
+style = "lang"
+version_format = "${major}"
+format = '[node $version]($style)[ · ](frame)'
+
+[rust]
+style = "lang"
+version_format = "${major}.${minor}"
+format = '[rs $version]($style)[ · ](frame)'
+
+[cmd_duration]
+min_time = 2000
+style = "slow"
+format = "[$duration]($style)[ · ](frame)"
+
+[status]
+disabled = false
+style = "bold bad"
+format = "[✗ $status]($style)[ · ](frame)"
+map_symbol = false
+pipestatus = false
+
+[fill]
+symbol = "─"
+style = "frame"
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "clock"
+format = "[$time]($style)"
+
+[character]
+success_symbol = "[❯](bold folder)"
+error_symbol = "[❯](bold bad)"
+vimcmd_symbol = "[❮](bold lang)"

@@ -2,7 +2,7 @@
 # GOJO'S HACKER STARSHIP THEME (Matrix green, Kali-style two-line prompt)
 # ------------------------------------------------------------------------------------------
 # Looks like:
-#   ┌──(gojo@PC)-[…/Projects/my-app]  main [?] 🐍 3.12 took 3s [21:45:09]
+#   ┌──(user@host)-[…/Projects/my-app]  main [?] 🐍 3.12 took 3s [21:45:09]
 #   └─❯
 #
 # Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste can't break them).
@@ -28,8 +28,10 @@ format = '''
 [palettes.matrix]
 neon  = "#00ff41"   # Matrix code green
 dim   = "#008f11"   # darker green
-ghost = "#3b6e3b"   # very dark green (for quiet text)
-cyan  = "#00e5ff"
+# ghost = "#3b6e3b" # original clock green
+ghost = "#6a916c"   # muted green that stays readable on black
+# cyan  = "#00e5ff" # original neon cyan
+cyan  = "#43a9b8"   # softer cyan for the folder
 amber = "#ffb000"
 alert = "#ff3131"
 
@@ -66,6 +68,9 @@ format = " [$symbol$branch]($style)"
 [git_status]
 style = "bold amber"
 format = '( [\[$all_status$ahead_behind\]]($style))'
+ahead = "↑"
+behind = "↓"
+diverged = "↑↓"
 
 # ------------------------------------------------------------------------------------------
 # Languages (only shown inside matching projects)

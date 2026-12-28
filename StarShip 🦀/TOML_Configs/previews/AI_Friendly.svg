@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802.0" height="303.0" viewBox="0 0 802.0 303.0" role="img" aria-label="AI_Friendly.toml  -  Windows Terminal (default Campbell)">
+<clipPath id="r"><rect width="802.0" height="303.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="802.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="401.0" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">AI_Friendly.toml  -  Windows Terminal (default Campbell)</text>
+<rect x="0" y="30" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="58" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># inside a git + Python + Node project with uncommitted work</text>
+<text x="14.0" y="80.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="612.0" lengthAdjust="spacing">cwd=~\Projects\my-app git=main *1 !1 +1 ?1 ^1 py=3.11 node=24 exit=0</text>
+<text x="14.0" y="101.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="108.0" lengthAdjust="spacing">&gt; git status</text>
+<rect x="0" y="121.0" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="149.0" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># after a failed command that took 4 s (exit code 1)</text>
+<text x="14.0" y="171.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="684.0" lengthAdjust="spacing">cwd=~\Projects\my-app git=main *1 !1 +1 ?1 ^1 py=3.11 node=24 took=4s exit=1</text>
+<text x="14.0" y="192.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="108.0" lengthAdjust="spacing">&gt; git status</text>
+<rect x="0" y="212.0" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="240.0" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># in a plain folder (no git, no project)</text>
+<text x="14.0" y="262.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="198.0" lengthAdjust="spacing">cwd=~\Downloads exit=0</text>
+<text x="14.0" y="283.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="108.0" lengthAdjust="spacing">&gt; git status</text>
+</g></svg>

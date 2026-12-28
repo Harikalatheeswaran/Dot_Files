@@ -1,0 +1,121 @@
+# ==========================================================================================
+# AI FRIENDLY (a prompt that is easy for AI agents and scripts to read; humans can read it too)
+# ------------------------------------------------------------------------------------------
+# Looks like (no colours at all):
+#   cwd=~\Projects\my-app git=main !1 +1 ?1 ^1 py=3.11 node=24 took=4s exit=1
+#   >
+#
+# Why this layout?
+#   * Plain ASCII, ZERO colour codes: nothing for a tool to strip, nothing to mis-decode.
+#   * Every value has a label (cwd= git= py= node= took= exit=), so a model or a regex can pick
+#     out "which folder?" and "did the last command fail?" without guessing from icons.
+#   * exit=0 is printed on success too, so "it worked" is a visible fact, not an absence.
+#   * No clock, no random order: the same state always prints the same line (fewer tokens, and
+#     easy to compare between runs).
+#   * One short info line + one `>` line, with no blank line between prompts.
+#
+# This is a DESIGN, not a magic switch: nothing in Starship detects AI tools by itself. See
+# 00_Configs.md for how to switch to this file only inside an agent's terminal.
+#
+# It also holds a ready-made status line for Claude Code in [profiles] at the bottom (opt-in).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+command_timeout = 500
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$cmd_duration\
+$status
+$character"""
+
+continuation_prompt = "... "
+
+[directory]
+truncation_length = 0
+truncate_to_repo = false
+read_only = ""
+format = "cwd=$path "
+
+[git_branch]
+symbol = ""
+format = "git=$branch "
+
+# Marks:  ! changed  + staged  ? new file  ^ ahead  v behind  = conflict  x deleted  > renamed  * stash
+[git_status]
+format = '($all_status$ahead_behind)'
+conflicted = "=${count} "
+ahead = "^${count} "
+behind = "v${count} "
+diverged = "^${ahead_count}v${behind_count} "
+untracked = "?${count} "
+stashed = "*${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = ">${count} "
+deleted = "x${count} "
+
+[python]
+symbol = ""
+version_format = "${major}.${minor}"
+format = "py=$version "
+
+[nodejs]
+symbol = ""
+version_format = "${major}"
+format = "node=$version "
+
+[rust]
+symbol = ""
+version_format = "${major}.${minor}"
+format = "rust=$version "
+
+[cmd_duration]
+min_time = 2000
+format = "took=$duration "
+
+# Prints the exit code of every command (0 = success)
+[status]
+disabled = false
+success_symbol = "ok"
+map_symbol = false
+format = "exit=$status"
+
+[character]
+success_symbol = ">"
+error_symbol = ">"
+vimcmd_symbol = "<"
+
+# --- Optional: status line for Claude Code (used by `starship statusline claude-code`) ---------
+# In ~/.claude/settings.json:  "statusLine": { "type": "command", "command": "starship statusline claude-code" }
+# Shows folder, git, model, context-window use and session cost (still colour-free).
+[profiles]
+claude-code = "$directory$git_branch$git_status$claude_model$claude_context$claude_cost"
+
+[claude_model]
+symbol = ""
+format = "model=$model "
+
+# Colour-free: show the context gauge and cost always, with no style
+[claude_context]
+format = "ctx=$percentage "
+
+[[claude_context.display]]
+threshold = 0
+style = "none"
+
+[claude_cost]
+symbol = ""
+format = 'cost=\$$cost '
+
+[[claude_cost.display]]
+threshold = 0
+style = "none"

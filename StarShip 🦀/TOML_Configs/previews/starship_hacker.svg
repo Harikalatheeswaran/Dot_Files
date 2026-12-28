@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="829.0" height="303.0" viewBox="0 0 829.0 303.0" role="img" aria-label="starship_hacker.toml  -  VS Code terminal (Aura Dark)">
+<clipPath id="r"><rect width="829.0" height="303.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="829.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="414.5" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">starship_hacker.toml  -  VS Code terminal (Aura Dark)</text>
+<rect x="0" y="30" width="829.0" height="91.0" fill="#000000"/>
+<text x="14" y="58" fill="#0d6884" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># inside a git + Python + Node project with uncommitted work</text>
+<text x="14.0" y="80.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">┌</text>
+<line x1="23.0" y1="75.5" x2="32.0" y2="75.5" stroke="#00ff41" stroke-width="1.2"/>
+<line x1="32.0" y1="75.5" x2="41.0" y2="75.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="41.0" y="80.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">(</text>
+<text x="50.0" y="80.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">user</text>
+<text x="86.0" y="80.0" fill="#008f11" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">@</text>
+<text x="95.0" y="80.0" fill="#008f11" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">host</text>
+<text x="131.0" y="80.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">)-[</text>
+<text x="158.0" y="80.0" fill="#43a9b8" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<text x="311.0" y="80.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">]</text>
+<circle cx="333.5" cy="75.5" r="3.2" fill="#00ff41"/>
+<text x="347.0" y="80.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="392.0" y="80.0" fill="#ffb000" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">[$!+?↑]</text>
+<circle cx="468.5" cy="75.5" r="3.2" fill="#ffb000"/>
+<text x="482.0" y="80.0" fill="#ffb000" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">v3.11.9</text>
+<circle cx="558.5" cy="75.5" r="3.2" fill="#00ff41"/>
+<text x="572.0" y="80.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="72.0" lengthAdjust="spacing">v24.14.0</text>
+<text x="653.0" y="80.0" fill="#6a916c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">[14:32:07]</text>
+<text x="14.0" y="101.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">└</text>
+<line x1="23.0" y1="96.5" x2="32.0" y2="96.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="32.0" y="101.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="50.0" y="101.0" fill="#18bdf0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="121.0" width="829.0" height="91.0" fill="#000000"/>
+<text x="14" y="149.0" fill="#0d6884" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># after a failed command that took 4 s (exit code 1)</text>
+<text x="14.0" y="171.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">┌</text>
+<line x1="23.0" y1="166.5" x2="32.0" y2="166.5" stroke="#00ff41" stroke-width="1.2"/>
+<line x1="32.0" y1="166.5" x2="41.0" y2="166.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="41.0" y="171.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">(</text>
+<text x="50.0" y="171.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">user</text>
+<text x="86.0" y="171.0" fill="#008f11" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">@</text>
+<text x="95.0" y="171.0" fill="#008f11" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">host</text>
+<text x="131.0" y="171.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">)-[</text>
+<text x="158.0" y="171.0" fill="#43a9b8" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<text x="311.0" y="171.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">]</text>
+<circle cx="333.5" cy="166.5" r="3.2" fill="#00ff41"/>
+<text x="347.0" y="171.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="392.0" y="171.0" fill="#ffb000" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">[$!+?↑]</text>
+<circle cx="468.5" cy="166.5" r="3.2" fill="#ffb000"/>
+<text x="482.0" y="171.0" fill="#ffb000" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">v3.11.9</text>
+<circle cx="558.5" cy="166.5" r="3.2" fill="#00ff41"/>
+<text x="572.0" y="171.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="72.0" lengthAdjust="spacing">v24.14.0</text>
+<text x="653.0" y="171.0" fill="#ffb000" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">took 4s</text>
+<text x="725.0" y="171.0" fill="#6a916c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">[14:32:07]</text>
+<text x="14.0" y="192.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">└</text>
+<line x1="23.0" y1="187.5" x2="32.0" y2="187.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="32.0" y="192.0" fill="#ff3131" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">✗</text>
+<text x="50.0" y="192.0" fill="#18bdf0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="212.0" width="829.0" height="91.0" fill="#000000"/>
+<text x="14" y="240.0" fill="#0d6884" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># in a plain folder (no git, no project)</text>
+<text x="14.0" y="262.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">┌</text>
+<line x1="23.0" y1="257.5" x2="32.0" y2="257.5" stroke="#00ff41" stroke-width="1.2"/>
+<line x1="32.0" y1="257.5" x2="41.0" y2="257.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="41.0" y="262.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">(</text>
+<text x="50.0" y="262.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">user</text>
+<text x="86.0" y="262.0" fill="#008f11" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">@</text>
+<text x="95.0" y="262.0" fill="#008f11" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">host</text>
+<text x="131.0" y="262.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">)-[</text>
+<text x="158.0" y="262.0" fill="#43a9b8" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="99.0" lengthAdjust="spacing">~\Downloads</text>
+<text x="257.0" y="262.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">]</text>
+<text x="275.0" y="262.0" fill="#6a916c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">[14:32:07]</text>
+<text x="14.0" y="283.0" fill="#00ff41" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">└</text>
+<line x1="23.0" y1="278.5" x2="32.0" y2="278.5" stroke="#00ff41" stroke-width="1.2"/>
+<text x="32.0" y="283.0" fill="#00ff41" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="50.0" y="283.0" fill="#18bdf0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+</g></svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802.0" height="303.0" viewBox="0 0 802.0 303.0" role="img" aria-label="Batman_Gotham.toml  -  Windows Terminal (default Campbell)">
+<clipPath id="r"><rect width="802.0" height="303.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="802.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="401.0" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">Batman_Gotham.toml  -  Windows Terminal (default Campbell)</text>
+<rect x="0" y="30" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="58" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># inside a git + Python + Node project with uncommitted work</text>
+<rect x="23.0" y="65.0" width="27.0" height="21.0" fill="#805ad5"/>
+<rect x="50.0" y="65.0" width="180.0" height="21.0" fill="#0f3460"/>
+<rect x="230.0" y="65.0" width="225.0" height="21.0" fill="#ecc94b"/>
+<rect x="455.0" y="65.0" width="144.0" height="21.0" fill="#2f855a"/>
+<polygon points="23.0,65.0 23.0,86.0 14.0,86.0" fill="#805ad5"/>
+<circle cx="36.5" cy="75.5" r="3.2" fill="#ffffff"/>
+<polygon points="50.0,65.0 59.0,65.0 50.0,86.0" fill="#805ad5"/>
+<text x="68.0" y="80.0" fill="#e2e8f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="162.0" lengthAdjust="spacing">~\Projects\my-app </text>
+<polygon points="230.0,65.0 239.0,65.0 230.0,86.0" fill="#0f3460"/>
+<circle cx="252.5" cy="75.5" r="3.2" fill="#1a1a2e"/>
+<text x="266.0" y="80.0" fill="#1a1a2e" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">main </text>
+<text x="311.0" y="80.0" fill="#1a1a2e" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="144.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1  </text>
+<polygon points="455.0,65.0 464.0,65.0 455.0,86.0" fill="#ecc94b"/>
+<circle cx="477.5" cy="75.5" r="3.2" fill="#ffffff"/>
+<text x="491.0" y="80.0" fill="#ffffff" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">3.11 </text>
+<polygon points="536.0,65.0 545.0,65.0 536.0,86.0" fill="#2f855a"/>
+<circle cx="558.5" cy="75.5" r="3.2" fill="#ffffff"/>
+<text x="572.0" y="80.0" fill="#ffffff" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">24 </text>
+<polygon points="599.0,65.0 608.0,65.0 599.0,86.0" fill="#2f855a"/>
+<text x="14.0" y="101.0" fill="#9f7aea" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="101.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="121.0" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="149.0" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># after a failed command that took 4 s (exit code 1)</text>
+<rect x="23.0" y="156.0" width="27.0" height="21.0" fill="#805ad5"/>
+<rect x="50.0" y="156.0" width="180.0" height="21.0" fill="#0f3460"/>
+<rect x="230.0" y="156.0" width="225.0" height="21.0" fill="#ecc94b"/>
+<rect x="455.0" y="156.0" width="144.0" height="21.0" fill="#2f855a"/>
+<rect x="599.0" y="156.0" width="117.0" height="21.0" fill="#c53030"/>
+<polygon points="23.0,156.0 23.0,177.0 14.0,177.0" fill="#805ad5"/>
+<circle cx="36.5" cy="166.5" r="3.2" fill="#ffffff"/>
+<polygon points="50.0,156.0 59.0,156.0 50.0,177.0" fill="#805ad5"/>
+<text x="68.0" y="171.0" fill="#e2e8f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="162.0" lengthAdjust="spacing">~\Projects\my-app </text>
+<polygon points="230.0,156.0 239.0,156.0 230.0,177.0" fill="#0f3460"/>
+<circle cx="252.5" cy="166.5" r="3.2" fill="#1a1a2e"/>
+<text x="266.0" y="171.0" fill="#1a1a2e" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">main </text>
+<text x="311.0" y="171.0" fill="#1a1a2e" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="144.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1  </text>
+<polygon points="455.0,156.0 464.0,156.0 455.0,177.0" fill="#ecc94b"/>
+<circle cx="477.5" cy="166.5" r="3.2" fill="#ffffff"/>
+<text x="491.0" y="171.0" fill="#ffffff" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">3.11 </text>
+<polygon points="536.0,156.0 545.0,156.0 536.0,177.0" fill="#2f855a"/>
+<circle cx="558.5" cy="166.5" r="3.2" fill="#ffffff"/>
+<text x="572.0" y="171.0" fill="#ffffff" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">24 </text>
+<polygon points="599.0,156.0 608.0,156.0 599.0,177.0" fill="#2f855a"/>
+<circle cx="621.5" cy="166.5" r="3.2" fill="#ffffff"/>
+<text x="635.0" y="171.0" fill="#ffffff" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">1 </text>
+<polygon points="653.0,156.0 662.0,156.0 653.0,177.0" fill="#c53030"/>
+<circle cx="675.5" cy="166.5" r="3.2" fill="#ffffff"/>
+<text x="689.0" y="171.0" fill="#ffffff" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">4s </text>
+<polygon points="716.0,156.0 725.0,156.0 716.0,177.0" fill="#c53030"/>
+<text x="14.0" y="192.0" fill="#fc8181" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="192.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="212.0" width="802.0" height="91.0" fill="#0C0C0C"/>
+<text x="14" y="240.0" fill="#767676" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># in a plain folder (no git, no project)</text>
+<rect x="23.0" y="247.0" width="27.0" height="21.0" fill="#805ad5"/>
+<rect x="50.0" y="247.0" width="126.0" height="21.0" fill="#0f3460"/>
+<polygon points="23.0,247.0 23.0,268.0 14.0,268.0" fill="#805ad5"/>
+<circle cx="36.5" cy="257.5" r="3.2" fill="#ffffff"/>
+<polygon points="50.0,247.0 59.0,247.0 50.0,268.0" fill="#805ad5"/>
+<text x="68.0" y="262.0" fill="#e2e8f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="108.0" lengthAdjust="spacing">~\Downloads </text>
+<polygon points="176.0,247.0 185.0,247.0 176.0,268.0" fill="#0f3460"/>
+<text x="14.0" y="283.0" fill="#9f7aea" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="283.0" fill="#cccccc" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+</g></svg>

@@ -1,0 +1,132 @@
+# ==========================================================================================
+# NOTHING DOT (monochrome dot-matrix: white + grey, red ONLY when something goes wrong)
+# ------------------------------------------------------------------------------------------
+# Looks like (colours not shown here):
+#   ~\Projects\my-app  main ○1 ●1 ·1 ↑1  py·3.11 ················································ 14:32
+#   ●
+#
+# Reading it:   ● staged   ○ modified   · untracked   ↑ ahead   ↓ behind
+#   - the arrow is a solid dot; after a failed command it turns red and an "○ 1" exit code shows
+#   - the clock sits at the right edge, joined to the folder by a line of dots
+#   - in vi mode the arrow becomes an empty dot ○
+#
+# Why you might like it: zero rainbow. Your eyes only go to red, so errors can't be missed.
+# Palette idea: Nothing OS (white / grey / one red). The red is a little lighter than Nothing's
+# own #D71921 because that one is only 4.0:1 on black; #FF3B3B passes 4.5:1 (readable).
+# Works with any font (no Nerd Font needed).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "nothing"
+
+# $fill stretches to the window width, so everything after it sits on the right edge.
+# (right_format does NOT work in PowerShell, $fill does.)
+format = '''
+$username$hostname$directory$git_branch$git_status$python$nodejs$rust$cmd_duration$status$jobs$fill $time
+$character'''
+
+continuation_prompt = "[·](faint) "
+
+[palettes.nothing]
+white  = "#FFFFFF"
+mute   = "#8C8C8C"      # quiet info
+faint  = "#6E6E6E"      # decoration only (the dotted line)
+accent = "#FF3B3B"      # the only colour: errors and root
+
+# ------------------------------------------------------------------------------------------
+# Who & where
+# ------------------------------------------------------------------------------------------
+[username]
+style_user = "mute"
+style_root = "bold accent"
+format = "[$user]($style)[@](faint)"
+
+[hostname]
+ssh_only = true
+style = "mute"
+format = "[$hostname]($style) "
+
+[directory]
+style = "bold white"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " ○"
+read_only_style = "accent"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = ""
+style = "mute"
+format = "[$branch]($style) "
+
+[git_status]
+style = "white"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↑${ahead_count}↓${behind_count} "
+untracked = "·${count} "
+stashed = "≡${count} "
+modified = "○${count} "
+staged = "●${count} "
+renamed = "»${count} "
+deleted = "×${count} "
+
+# ------------------------------------------------------------------------------------------
+# Languages: only inside matching projects
+# ------------------------------------------------------------------------------------------
+[python]
+style = "mute"
+version_format = "${major}.${minor}"
+format = '[py·$version( \($virtualenv\))]($style) '
+
+[nodejs]
+style = "mute"
+version_format = "${major}"
+format = '[node·$version]($style) '
+
+[rust]
+style = "mute"
+version_format = "${major}.${minor}"
+format = '[rs·$version]($style) '
+
+# ------------------------------------------------------------------------------------------
+# Feedback
+# ------------------------------------------------------------------------------------------
+[cmd_duration]
+min_time = 2000
+style = "mute"
+format = "[$duration]($style) "
+
+# Shown only when the last command failed
+[status]
+disabled = false
+style = "bold accent"
+format = "[○ $status]($style) "
+map_symbol = false
+pipestatus = false
+
+[jobs]
+style = "mute"
+symbol_threshold = 1
+number_threshold = 1
+format = "[$number bg]($style) "
+
+[fill]
+symbol = "·"
+style = "faint"
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "mute"
+format = "[$time]($style)"
+
+[character]
+success_symbol = "[●](bold white)"
+error_symbol = "[●](bold accent)"
+vimcmd_symbol = "[○](bold white)"

@@ -1,0 +1,163 @@
+# ==========================================================================================
+# CATPPUCCIN MINIMAL (my personal favourite: calm, readable, fast to scan)
+# ------------------------------------------------------------------------------------------
+# Looks like (colours not shown here):
+#   ~\Projects\my-app  main !1 +1 ?1 ↑1  py 3.12  node 22  4s
+#   ❯
+#
+# Why it is easy on the eyes:
+#   - two lines: the info sits on top, the line you type on is always at the far left
+#   - one pastel colour per job (blue = where, grey = git branch, peach = dirty, yellow = slow)
+#   - almost nothing is shown when there is nothing to say (clean repo = no status at all)
+#   - works with any font; the only special glyph is the git branch icon (U+E0A0)
+#
+# Switch flavour with ONE line: change `palette = ...` below
+#   catppuccin_mocha     dark (default)          catppuccin_macchiato  dark, a bit lighter
+#   catppuccin_frappe    dark, softest contrast  catppuccin_latte      LIGHT terminals only
+#
+# Style idea: Pure prompt (sindresorhus/pure). Palette: catppuccin/starship (MIT).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "catppuccin_mocha"
+
+# Line 1: [user@host only over SSH/root] folder, git, languages, slow-command timer
+# Line 2: the prompt arrow
+format = '''
+$username$hostname$directory$git_branch$git_status$python$nodejs$rust$cmd_duration
+$character'''
+
+# The "..." shown when you press Enter on an unfinished command
+continuation_prompt = "[∙](muted) "
+
+# ------------------------------------------------------------------------------------------
+# Colours by ROLE (so every flavour only has to fill in the same 9 names)
+#   text   normal text        muted  quiet info (git branch, languages)
+#   path   folder             accent prompt arrow
+#   dirty  uncommitted work   remote ahead/behind of the remote branch
+#   warn   slow command       bad    errors / root        ok  vi-mode "normal"
+# ------------------------------------------------------------------------------------------
+[palettes.catppuccin_mocha]
+text   = "#cdd6f4"
+muted  = "#9399b2"
+path   = "#89b4fa"
+accent = "#cba6f7"
+dirty  = "#fab387"
+remote = "#94e2d5"
+warn   = "#f9e2af"
+bad    = "#f38ba8"
+ok     = "#a6e3a1"
+
+[palettes.catppuccin_macchiato]
+text   = "#cad3f5"
+muted  = "#939ab7"
+path   = "#8aadf4"
+accent = "#c6a0f6"
+dirty  = "#f5a97f"
+remote = "#8bd5ca"
+warn   = "#eed49f"
+bad    = "#ed8796"
+ok     = "#a6da95"
+
+[palettes.catppuccin_frappe]
+text   = "#c6d0f5"
+muted  = "#949cbb"
+path   = "#8caaee"
+accent = "#ca9ee6"
+dirty  = "#ef9f76"
+remote = "#81c8be"
+warn   = "#e5c890"
+bad    = "#e78284"
+ok     = "#a6d189"
+
+# Latte is Catppuccin's LIGHT flavour. A few of its official pastels (peach, teal, yellow)
+# are too pale on a light background, so dirty/remote/warn use darker shades of the same hue.
+[palettes.catppuccin_latte]
+text   = "#4c4f69"
+muted  = "#5c5f77"
+path   = "#1e66f5"
+accent = "#8839ef"
+dirty  = "#a8420a"
+remote = "#0e7490"
+warn   = "#8a5a00"
+bad    = "#d20f39"
+ok     = "#2d7d1f"
+
+# ------------------------------------------------------------------------------------------
+# Who & where
+# ------------------------------------------------------------------------------------------
+# Only shown over SSH or as admin/root, so you always know when you are NOT on your own PC.
+[username]
+style_user = "muted"
+style_root = "bold bad"
+format = "[$user]($style)[@](muted)"
+
+[hostname]
+ssh_only = true
+style = "muted"
+format = "[$hostname]($style) "
+
+[directory]
+style = "bold path"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " ro"
+read_only_style = "bad"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+# ------------------------------------------------------------------------------------------
+# Git (a clean repo shows only the branch name)
+# ------------------------------------------------------------------------------------------
+[git_branch]
+symbol = "\ue0a0 "                       # branch icon
+style = "muted"
+format = "[$symbol$branch]($style) "
+
+# !1 modified  +1 staged  ?1 untracked  ≡1 stashed  ↑1 ahead  ↓1 behind  =1 conflict  ✗1 deleted
+[git_status]
+style = "dirty"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↑${ahead_count}↓${behind_count} "
+untracked = "?${count} "
+stashed = "≡${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "✗${count} "
+
+# ------------------------------------------------------------------------------------------
+# Languages: short text labels, only inside matching projects
+# ------------------------------------------------------------------------------------------
+[python]
+style = "muted"
+version_format = "${major}.${minor}"
+format = '[py $version( \($virtualenv\))]($style) '
+
+[nodejs]
+style = "muted"
+version_format = "${major}"
+format = '[node $version]($style) '
+
+[rust]
+style = "muted"
+version_format = "${major}.${minor}"
+format = '[rs $version]($style) '
+
+# ------------------------------------------------------------------------------------------
+# Extras
+# ------------------------------------------------------------------------------------------
+[cmd_duration]
+min_time = 3000                          # only for commands slower than 3 s
+style = "warn"
+format = "[$duration]($style)"
+
+[character]
+success_symbol = "[❯](bold accent)"      # last command worked
+error_symbol = "[❯](bold bad)"           # last command failed
+vimcmd_symbol = "[❮](bold ok)"           # vi "normal" mode

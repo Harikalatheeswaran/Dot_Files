@@ -2,7 +2,7 @@
 # GOJO'S JOKER STARSHIP THEME (neon green + neon purple on dark, Kali-style two-line prompt)
 # ------------------------------------------------------------------------------------------
 # Looks like:
-#   ┌──(gojo@PC)-[…/Projects/my-app]  main [?]  v3.12.0 took 3s [21:45:09]
+#   ┌──(user@host)-[…/Projects/my-app]  main [?]  v3.12.0 took 3s [21:45:09]
 #   └─❯
 #
 # Colours come from the "Joker" theme of the AUTT web UI.
@@ -29,8 +29,10 @@ format = '''
 # ------------------------------------------------------------------------------------------
 [palettes.joker]
 neon   = "#39FF14"   # neon green: frame, prompt arrow, things you act on
-purple = "#9D00FF"   # neon purple: the Joker's suit
-cyan   = "#00E5FF"   # neon cyan: "@" and folder (alternatives: neon blue "#00BFFF", VS Code blue "#3794FF")
+# purple = "#9D00FF" # original neon purple
+purple = "#AC69DE"   # more legible on black: host and Git branch
+# cyan   = "#00E5FF" # original neon cyan
+cyan   = "#43A9B8"   # softer cyan: "@" and folder
 lilac  = "#B7A9CC"   # muted lilac
 smoke  = "#A08FBA"   # quiet text (clock)
 pink   = "#FF5C77"   # warnings / changes
@@ -69,6 +71,9 @@ format = " [$symbol$branch]($style)"
 [git_status]
 style = "bold pink"
 format = '( [\[$all_status$ahead_behind\]]($style))'
+ahead = "↑"
+behind = "↓"
+diverged = "↑↓"
 
 # ------------------------------------------------------------------------------------------
 # Languages (only shown inside matching projects)

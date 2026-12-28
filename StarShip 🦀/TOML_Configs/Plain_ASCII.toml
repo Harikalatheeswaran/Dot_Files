@@ -1,0 +1,111 @@
+# ==========================================================================================
+# PLAIN ASCII (works anywhere: no Nerd Font, no emoji, no special symbols)
+# ------------------------------------------------------------------------------------------
+# Looks like:
+#   ~\Projects\my-app on main !1 +1 ?1 ^1 py 3.11 node 24 took 4s
+#   >
+#
+# Every character is plain keyboard ASCII, so it works in the old console, over SSH, on a
+# server, in a screen reader, in a log file, or in a terminal where the font has no icons.
+# Colours are your terminal's own named colours (not fixed hex values), so YOUR terminal theme
+# decides the contrast. That makes this the safest pick when a colour scheme looks washed out.
+#
+# Git marks:  ! changed   + staged   ? new file   ^ ahead of remote   v behind remote
+#             = conflict  x deleted  > renamed    * stash
+#
+# Style idea: Starship's plain-text-symbols preset, written as a small hand-made config.
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+format = """
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$cmd_duration\
+$status
+$character"""
+
+continuation_prompt = "... "
+
+# Shown only over SSH or when running as administrator/root
+[username]
+style_user = "bright-yellow"
+style_root = "bold bright-red"
+format = "[$user]($style)@"
+
+[hostname]
+ssh_only = true
+style = "bright-yellow"
+format = "[$hostname]($style) "
+
+[directory]
+style = "bold bright-cyan"
+truncation_length = 3
+truncation_symbol = "../"
+read_only = " [ro]"
+read_only_style = "bright-red"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = ""
+style = "bold"
+format = "on [$symbol$branch]($style) "
+
+[git_status]
+style = "bright-yellow"
+format = '([$all_status$ahead_behind]($style))'
+conflicted = "=${count} "
+ahead = "^${count} "
+behind = "v${count} "
+diverged = "^${ahead_count}v${behind_count} "
+untracked = "?${count} "
+stashed = "*${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = ">${count} "
+deleted = "x${count} "
+
+[python]
+symbol = "py "
+version_format = "${major}.${minor}"
+format = "[$symbol$version( \\($virtualenv\\))]($style) "
+style = "bright-green"
+
+[nodejs]
+symbol = "node "
+version_format = "${major}"
+format = "[$symbol$version]($style) "
+style = "bright-green"
+
+[rust]
+symbol = "rust "
+version_format = "${major}.${minor}"
+format = "[$symbol$version]($style) "
+style = "bright-green"
+
+[cmd_duration]
+min_time = 2000
+format = "took [$duration]($style) "
+style = "bright-yellow"
+
+# Shows the exit code only when a command fails
+[status]
+disabled = false
+symbol = "x "
+format = "[$symbol$status]($style) "
+style = "bold bright-red"
+map_symbol = false
+
+[character]
+success_symbol = "[>](bold bright-green)"
+error_symbol = "[>](bold bright-red)"
+vimcmd_symbol = "[<](bold bright-yellow)"

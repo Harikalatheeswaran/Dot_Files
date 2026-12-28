@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802.0" height="303.0" viewBox="0 0 802.0 303.0" role="img" aria-label="Info_Bar.toml  -  Nord base">
+<clipPath id="r"><rect width="802.0" height="303.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="802.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="401.0" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">Info_Bar.toml  -  Nord base</text>
+<rect x="0" y="30" width="802.0" height="91.0" fill="#2E3440"/>
+<text x="14" y="58" fill="#8c929d" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># inside a git + Python + Node project with uncommitted work</text>
+<path d="M23.0,75.5 L23.0,75.5 Q18.5,75.5 18.5,80.0 L18.5,86.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="75.5" x2="32.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="41.0" y="80.0" fill="#88c0d0" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="207.5" cy="75.5" r="3.2" fill="#c3a0bd"/>
+<text x="221.0" y="80.0" fill="#c3a0bd" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="266.0" y="80.0" fill="#dc9a82" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<line x1="410.0" y1="75.5" x2="419.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="419.0" y1="75.5" x2="428.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="428.0" y1="75.5" x2="437.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="437.0" y1="75.5" x2="446.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="446.0" y1="75.5" x2="455.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="455.0" y1="75.5" x2="464.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="464.0" y1="75.5" x2="473.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="473.0" y1="75.5" x2="482.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="482.0" y1="75.5" x2="491.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="491.0" y1="75.5" x2="500.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="509.0" y="80.0" fill="#a3be8c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="581.0" y="80.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="599.0" y="80.0" fill="#a3be8c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="671.0" y="80.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="689.0" y="80.0" fill="#e5e9f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">15:13</text>
+<line x1="743.0" y1="75.5" x2="752.0" y2="75.5" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M752.0,75.5 L752.0,75.5 Q756.5,75.5 756.5,80.0 L756.5,86.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M23.0,96.5 L23.0,96.5 Q18.5,96.5 18.5,92.0 L18.5,86.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="96.5" x2="32.0" y2="96.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="32.0" y="101.0" fill="#88c0d0" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="50.0" y="101.0" fill="#d8dee9" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="121.0" width="802.0" height="91.0" fill="#2E3440"/>
+<text x="14" y="149.0" fill="#8c929d" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># after a failed command that took 4 s (exit code 1)</text>
+<path d="M23.0,166.5 L23.0,166.5 Q18.5,166.5 18.5,171.0 L18.5,177.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="166.5" x2="32.0" y2="166.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="41.0" y="171.0" fill="#88c0d0" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="153.0" lengthAdjust="spacing">~\Projects\my-app</text>
+<circle cx="207.5" cy="166.5" r="3.2" fill="#c3a0bd"/>
+<text x="221.0" y="171.0" fill="#c3a0bd" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="36.0" lengthAdjust="spacing">main</text>
+<text x="266.0" y="171.0" fill="#dc9a82" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="135.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1 </text>
+<line x1="410.0" y1="166.5" x2="419.0" y2="166.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="428.0" y="171.0" fill="#a3be8c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">py 3.11</text>
+<text x="500.0" y="171.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="518.0" y="171.0" fill="#a3be8c" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="63.0" lengthAdjust="spacing">node 24</text>
+<text x="590.0" y="171.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="608.0" y="171.0" fill="#ebcb8b" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">4s</text>
+<text x="635.0" y="171.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="653.0" y="171.0" fill="#e58d96" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">✗ 1</text>
+<text x="689.0" y="171.0" fill="#6b7a99" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="18.0" lengthAdjust="spacing">· </text>
+<text x="707.0" y="171.0" fill="#e5e9f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">15:13</text>
+<line x1="761.0" y1="166.5" x2="770.0" y2="166.5" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M770.0,166.5 L770.0,166.5 Q774.5,166.5 774.5,171.0 L774.5,177.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M23.0,187.5 L23.0,187.5 Q18.5,187.5 18.5,183.0 L18.5,177.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="187.5" x2="32.0" y2="187.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="32.0" y="192.0" fill="#e58d96" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="50.0" y="192.0" fill="#d8dee9" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="212.0" width="802.0" height="91.0" fill="#2E3440"/>
+<text x="14" y="240.0" fill="#8c929d" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># in a plain folder (no git, no project)</text>
+<path d="M23.0,257.5 L23.0,257.5 Q18.5,257.5 18.5,262.0 L18.5,268.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="257.5" x2="32.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="41.0" y="262.0" fill="#88c0d0" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="99.0" lengthAdjust="spacing">~\Downloads</text>
+<line x1="149.0" y1="257.5" x2="158.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="158.0" y1="257.5" x2="167.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="167.0" y1="257.5" x2="176.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="176.0" y1="257.5" x2="185.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="185.0" y1="257.5" x2="194.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="194.0" y1="257.5" x2="203.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="203.0" y1="257.5" x2="212.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="212.0" y1="257.5" x2="221.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="221.0" y1="257.5" x2="230.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="230.0" y1="257.5" x2="239.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="239.0" y1="257.5" x2="248.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="248.0" y1="257.5" x2="257.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="257.0" y1="257.5" x2="266.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="266.0" y1="257.5" x2="275.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="275.0" y1="257.5" x2="284.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="284.0" y1="257.5" x2="293.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="293.0" y1="257.5" x2="302.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="302.0" y1="257.5" x2="311.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="311.0" y1="257.5" x2="320.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="320.0" y1="257.5" x2="329.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="329.0" y1="257.5" x2="338.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="338.0" y1="257.5" x2="347.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="347.0" y1="257.5" x2="356.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="356.0" y1="257.5" x2="365.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="365.0" y1="257.5" x2="374.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="374.0" y1="257.5" x2="383.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="383.0" y1="257.5" x2="392.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="392.0" y1="257.5" x2="401.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="401.0" y1="257.5" x2="410.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="410.0" y1="257.5" x2="419.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="419.0" y1="257.5" x2="428.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="428.0" y1="257.5" x2="437.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="437.0" y1="257.5" x2="446.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="446.0" y1="257.5" x2="455.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="455.0" y1="257.5" x2="464.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="464.0" y1="257.5" x2="473.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="473.0" y1="257.5" x2="482.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="482.0" y1="257.5" x2="491.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="491.0" y1="257.5" x2="500.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="500.0" y1="257.5" x2="509.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="509.0" y1="257.5" x2="518.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="518.0" y1="257.5" x2="527.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="527.0" y1="257.5" x2="536.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="536.0" y1="257.5" x2="545.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="545.0" y1="257.5" x2="554.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="554.0" y1="257.5" x2="563.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="563.0" y1="257.5" x2="572.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="572.0" y1="257.5" x2="581.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="581.0" y1="257.5" x2="590.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="590.0" y1="257.5" x2="599.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="599.0" y1="257.5" x2="608.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="608.0" y1="257.5" x2="617.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="617.0" y1="257.5" x2="626.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="626.0" y1="257.5" x2="635.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="635.0" y1="257.5" x2="644.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="644.0" y1="257.5" x2="653.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="653.0" y1="257.5" x2="662.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="662.0" y1="257.5" x2="671.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="671.0" y1="257.5" x2="680.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="689.0" y="262.0" fill="#e5e9f0" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">15:13</text>
+<line x1="743.0" y1="257.5" x2="752.0" y2="257.5" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M752.0,257.5 L752.0,257.5 Q756.5,257.5 756.5,262.0 L756.5,268.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<path d="M23.0,278.5 L23.0,278.5 Q18.5,278.5 18.5,274.0 L18.5,268.0" fill="none" stroke="#6b7a99" stroke-width="1.2"/>
+<line x1="23.0" y1="278.5" x2="32.0" y2="278.5" stroke="#6b7a99" stroke-width="1.2"/>
+<text x="32.0" y="283.0" fill="#88c0d0" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="50.0" y="283.0" fill="#d8dee9" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+</g></svg>

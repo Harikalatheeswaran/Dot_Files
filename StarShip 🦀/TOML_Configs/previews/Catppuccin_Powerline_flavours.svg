@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802.0" height="303.0" viewBox="0 0 802.0 303.0" role="img" aria-label="Catppuccin_Powerline.toml  -  four flavours, one line to switch">
+<clipPath id="r"><rect width="802.0" height="303.0" rx="10"/></clipPath><g clip-path="url(#r)">
+<rect width="802.0" height="30" fill="#2b2b2b"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f56"/><circle cx="36" cy="15" r="5" fill="#ffbd2e"/><circle cx="54" cy="15" r="5" fill="#27c93f"/>
+<text x="401.0" y="20" fill="#d0d0d0" font-size="13" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">Catppuccin_Powerline.toml  -  four flavours, one line to switch</text>
+<rect x="0" y="30" width="802.0" height="91.0" fill="#1e1e2e"/>
+<text x="14" y="58" fill="#7e839b" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_mocha&quot;</text>
+<rect x="23.0" y="65.0" width="27.0" height="21.0" fill="#cba6f7"/>
+<rect x="50.0" y="65.0" width="180.0" height="21.0" fill="#89b4fa"/>
+<rect x="230.0" y="65.0" width="225.0" height="21.0" fill="#a6e3a1"/>
+<rect x="455.0" y="65.0" width="144.0" height="21.0" fill="#fab387"/>
+<path d="M23.0,65.0 A9.0,10.5 0 0 0 23.0,86.0 Z" fill="#cba6f7"/>
+<circle cx="36.5" cy="75.5" r="3.2" fill="#11111b"/>
+<polygon points="50.0,65.0 59.0,75.5 50.0,86.0" fill="#cba6f7"/>
+<text x="68.0" y="80.0" fill="#11111b" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="162.0" lengthAdjust="spacing">~\Projects\my-app </text>
+<polygon points="230.0,65.0 239.0,75.5 230.0,86.0" fill="#89b4fa"/>
+<circle cx="252.5" cy="75.5" r="3.2" fill="#11111b"/>
+<text x="266.0" y="80.0" fill="#11111b" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">main </text>
+<text x="311.0" y="80.0" fill="#11111b" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="144.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1  </text>
+<polygon points="455.0,65.0 464.0,75.5 455.0,86.0" fill="#a6e3a1"/>
+<circle cx="477.5" cy="75.5" r="3.2" fill="#11111b"/>
+<text x="491.0" y="80.0" fill="#11111b" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">3.11 </text>
+<polygon points="536.0,65.0 545.0,75.5 536.0,86.0" fill="#fab387"/>
+<circle cx="558.5" cy="75.5" r="3.2" fill="#11111b"/>
+<text x="572.0" y="80.0" fill="#11111b" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">24 </text>
+<polygon points="599.0,65.0 608.0,75.5 599.0,86.0" fill="#fab387"/>
+<text x="14.0" y="101.0" fill="#cba6f7" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="101.0" fill="#cdd6f4" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="121.0" width="802.0" height="91.0" fill="#24273a"/>
+<text x="14" y="149.0" fill="#7f86a1" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_macchiato&quot;</text>
+<rect x="23.0" y="156.0" width="27.0" height="21.0" fill="#c6a0f6"/>
+<rect x="50.0" y="156.0" width="180.0" height="21.0" fill="#8aadf4"/>
+<rect x="230.0" y="156.0" width="225.0" height="21.0" fill="#a6da95"/>
+<rect x="455.0" y="156.0" width="144.0" height="21.0" fill="#f5a97f"/>
+<path d="M23.0,156.0 A9.0,10.5 0 0 0 23.0,177.0 Z" fill="#c6a0f6"/>
+<circle cx="36.5" cy="166.5" r="3.2" fill="#181926"/>
+<polygon points="50.0,156.0 59.0,166.5 50.0,177.0" fill="#c6a0f6"/>
+<text x="68.0" y="171.0" fill="#181926" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="162.0" lengthAdjust="spacing">~\Projects\my-app </text>
+<polygon points="230.0,156.0 239.0,166.5 230.0,177.0" fill="#8aadf4"/>
+<circle cx="252.5" cy="166.5" r="3.2" fill="#181926"/>
+<text x="266.0" y="171.0" fill="#181926" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">main </text>
+<text x="311.0" y="171.0" fill="#181926" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="144.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1  </text>
+<polygon points="455.0,156.0 464.0,166.5 455.0,177.0" fill="#a6da95"/>
+<circle cx="477.5" cy="166.5" r="3.2" fill="#181926"/>
+<text x="491.0" y="171.0" fill="#181926" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">3.11 </text>
+<polygon points="536.0,156.0 545.0,166.5 536.0,177.0" fill="#f5a97f"/>
+<circle cx="558.5" cy="166.5" r="3.2" fill="#181926"/>
+<text x="572.0" y="171.0" fill="#181926" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">24 </text>
+<polygon points="599.0,156.0 608.0,166.5 599.0,177.0" fill="#f5a97f"/>
+<text x="14.0" y="192.0" fill="#c6a0f6" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="192.0" fill="#cad3f5" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+<rect x="0" y="212.0" width="802.0" height="91.0" fill="#303446"/>
+<text x="14" y="240.0" fill="#828aa6" font-size="12" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-style="italic"># palette = &quot;catppuccin_frappe&quot;</text>
+<rect x="23.0" y="247.0" width="27.0" height="21.0" fill="#ca9ee6"/>
+<rect x="50.0" y="247.0" width="180.0" height="21.0" fill="#8caaee"/>
+<rect x="230.0" y="247.0" width="225.0" height="21.0" fill="#a6d189"/>
+<rect x="455.0" y="247.0" width="144.0" height="21.0" fill="#ef9f76"/>
+<path d="M23.0,247.0 A9.0,10.5 0 0 0 23.0,268.0 Z" fill="#ca9ee6"/>
+<circle cx="36.5" cy="257.5" r="3.2" fill="#232634"/>
+<polygon points="50.0,247.0 59.0,257.5 50.0,268.0" fill="#ca9ee6"/>
+<text x="68.0" y="262.0" fill="#232634" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="162.0" lengthAdjust="spacing">~\Projects\my-app </text>
+<polygon points="230.0,247.0 239.0,257.5 230.0,268.0" fill="#8caaee"/>
+<circle cx="252.5" cy="257.5" r="3.2" fill="#232634"/>
+<text x="266.0" y="262.0" fill="#232634" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">main </text>
+<text x="311.0" y="262.0" fill="#232634" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="144.0" lengthAdjust="spacing">≡1 !1 +1 ?1 ↑1  </text>
+<polygon points="455.0,247.0 464.0,257.5 455.0,268.0" fill="#a6d189"/>
+<circle cx="477.5" cy="257.5" r="3.2" fill="#232634"/>
+<text x="491.0" y="262.0" fill="#232634" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="45.0" lengthAdjust="spacing">3.11 </text>
+<polygon points="536.0,247.0 545.0,257.5 536.0,268.0" fill="#ef9f76"/>
+<circle cx="558.5" cy="257.5" r="3.2" fill="#232634"/>
+<text x="572.0" y="262.0" fill="#232634" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="27.0" lengthAdjust="spacing">24 </text>
+<polygon points="599.0,247.0 608.0,257.5 599.0,268.0" fill="#ef9f76"/>
+<text x="14.0" y="283.0" fill="#ca9ee6" font-weight="bold" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="9.0" lengthAdjust="spacing">❯</text>
+<text x="32.0" y="283.0" fill="#c6d0f5" font-size="15" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" xml:space="preserve" textLength="90.0" lengthAdjust="spacing">git status</text>
+</g></svg>

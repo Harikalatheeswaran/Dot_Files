@@ -1,0 +1,156 @@
+# ==========================================================================================
+# CATPPUCCIN POWERLINE (pastel pills with rounded caps, dark text on soft colour)
+# ------------------------------------------------------------------------------------------
+# Looks like (pills are coloured blocks, colours not shown):
+#   (  )▶ ~\Projects\my-app ▶  main !1 +1 ▶  3.12  22 ▶ 4s ▶
+#   ❯
+#
+#   mauve = OS    blue = folder    green = git    peach = languages    yellow = slow command
+#   red = failed command (the pill appears only when the exit code is not 0)
+#   Pills appear only when they have something to say.
+#
+# Why dark text on pastel pills? It gives 6:1 to 15:1 contrast on every dark flavour, far
+# better than coloured text on a coloured background.
+#
+# Switch flavour with ONE line: change `palette = ...` below (dark flavours only).
+#   catppuccin_mocha (default)  catppuccin_macchiato  catppuccin_frappe
+# Latte (light) is not included: its pills need a different text colour per pill, so use
+# Catppuccin_Minimal.toml (it has a latte palette) on a light terminal.
+#
+# Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste cannot break them).
+# Style idea: Starship's catppuccin-powerline preset and typecraft-dev/dotfiles; palette from
+# catppuccin/starship (MIT). Every pill draws its own arrow with `fg:prev_bg`, so a missing
+# pill never leaves a gap.
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "catppuccin_mocha"
+
+format = """
+[\ue0b6](fg:mauve)$os[\ue0b0](fg:mauve bg:blue)\
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$status\
+$cmd_duration\
+[\ue0b0](fg:prev_bg)
+$character"""
+
+continuation_prompt = "[∙](overlay) "
+
+# ink = text colour on the pills (Catppuccin "crust"); overlay = quiet text on the terminal background
+[palettes.catppuccin_mocha]
+ink     = "#11111b"
+overlay = "#9399b2"
+mauve   = "#cba6f7"
+blue    = "#89b4fa"
+green   = "#a6e3a1"
+peach   = "#fab387"
+yellow  = "#f9e2af"
+red     = "#f38ba8"
+
+[palettes.catppuccin_macchiato]
+ink     = "#181926"
+overlay = "#939ab7"
+mauve   = "#c6a0f6"
+blue    = "#8aadf4"
+green   = "#a6da95"
+peach   = "#f5a97f"
+yellow  = "#eed49f"
+red     = "#ed8796"
+
+[palettes.catppuccin_frappe]
+ink     = "#232634"
+overlay = "#949cbb"
+mauve   = "#ca9ee6"
+blue    = "#8caaee"
+green   = "#a6d189"
+peach   = "#ef9f76"
+yellow  = "#e5c890"
+red     = "#e78284"
+
+[os]
+disabled = false
+style = "bg:mauve fg:ink"
+format = "[ $symbol ]($style)"
+
+[os.symbols]
+Windows = "\uf17a"
+Ubuntu = "\uf31b"
+Debian = "\uf306"
+Arch = "\uf303"
+Fedora = "\uf30a"
+NixOS = "\uf313"
+Alpine = "\uf300"
+Macos = "\uf179"
+Linux = "\uf17c"
+
+[directory]
+style = "bg:blue fg:ink bold"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uf023"
+read_only_style = "bg:blue fg:ink"
+format = "[ $path]($style)[$read_only]($read_only_style)[ ]($style)"
+
+[git_branch]
+symbol = "\ue0a0 "
+style = "bg:green fg:ink"
+format = "[\ue0b0](fg:prev_bg bg:green)[ $symbol$branch ]($style)"
+
+[git_status]
+style = "bg:green fg:ink bold"
+format = '([$all_status$ahead_behind ]($style))'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↑${ahead_count}↓${behind_count} "
+untracked = "?${count} "
+stashed = "≡${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "✗${count} "
+
+[python]
+symbol = "\ue73c "
+style = "bg:peach fg:ink"
+version_format = "${major}.${minor}"
+format = "[\ue0b0](fg:prev_bg bg:peach)[ $symbol$version( \\($virtualenv\\)) ]($style)"
+
+[nodejs]
+symbol = "\ue718 "
+style = "bg:peach fg:ink"
+version_format = "${major}"
+format = "[\ue0b0](fg:prev_bg bg:peach)[ $symbol$version ]($style)"
+
+[rust]
+symbol = "\ue7a8 "
+style = "bg:peach fg:ink"
+version_format = "${major}.${minor}"
+format = "[\ue0b0](fg:prev_bg bg:peach)[ $symbol$version ]($style)"
+
+# The red pill appears only when the last command failed
+[status]
+disabled = false
+symbol = "\uf00d "
+style = "bg:red fg:ink bold"
+format = "[\ue0b0](fg:prev_bg bg:red)[ $symbol$status ]($style)"
+map_symbol = false
+pipestatus = false
+
+[cmd_duration]
+min_time = 2000
+style = "bg:yellow fg:ink"
+format = "[\ue0b0](fg:prev_bg bg:yellow)[ \uf252 $duration ]($style)"
+
+[character]
+success_symbol = "[❯](bold mauve)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold green)"

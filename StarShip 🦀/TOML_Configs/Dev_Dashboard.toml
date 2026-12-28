@@ -1,0 +1,183 @@
+# ==========================================================================================
+# DEV DASHBOARD (everything a developer needs, on ONE line, only when it matters)
+# ------------------------------------------------------------------------------------------
+# Looks like (icons are Nerd Font glyphs, colours not shown):
+#   ~\Projects\my-app  main !1 +1 ?1 ≡1 ↑1 +14 -8  3.12  22  4s ✗ 1 ❯
+#
+#   OS icon, folder, git branch, git counts (!1 modified, +1 staged, ?1 untracked,
+#   ≡1 stash, ↑1 ahead), lines added/removed vs HEAD, language versions (Python, Node, Rust,
+#   Go), Docker, Kubernetes (context + namespace), Terraform workspace, slow-command timer,
+#   background jobs and the exit code of a failed command.
+#   Nothing is printed for tools you are not using, so an empty folder stays tiny.
+#
+# Trade-off: it is the busiest prompt here and the typing area starts after it.
+#   If a line gets too long, switch to Catppuccin_Minimal.toml or turn a module off:
+#   add `disabled = true` under its [section].
+# Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste cannot break them).
+# Palette: Tokyo Night (folke/tokyonight.nvim, MIT).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "tokyo"
+command_timeout = 800        # git / version look-ups get a little more time before being skipped
+
+format = '''
+$os$username$hostname$directory$git_branch$git_status$git_metrics$python$nodejs$rust$golang$docker_context$kubernetes$terraform$cmd_duration$jobs$status$character'''
+
+continuation_prompt = "[∙](comment) "
+
+[palettes.tokyo]
+text    = "#C0CAF5"
+comment = "#7982B0"     # quiet text (brightened from Tokyo Night's #565F89 so it is readable)
+blue    = "#7AA2F7"
+cyan    = "#7DCFFF"
+green   = "#9ECE6A"
+yellow  = "#E0AF68"
+orange  = "#FF9E64"
+red     = "#F7768E"
+purple  = "#BB9AF7"
+teal    = "#73DACA"
+
+# ------------------------------------------------------------------------------------------
+# Machine & folder
+# ------------------------------------------------------------------------------------------
+[os]
+disabled = false
+style = "bold blue"
+format = "[$symbol]($style)"
+
+[os.symbols]
+Windows = "\uf17a "
+Ubuntu = "\uf31b "
+Debian = "\uf306 "
+Arch = "\uf303 "
+Fedora = "\uf30a "
+NixOS = "\uf313 "
+Alpine = "\uf300 "
+Macos = "\uf179 "
+Linux = "\uf17c "
+
+[username]
+style_user = "yellow"
+style_root = "bold red"
+format = "[$user]($style)[@](comment)"
+
+[hostname]
+ssh_only = true
+style = "yellow"
+format = "[$hostname]($style) "
+
+[directory]
+style = "bold cyan"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uf023"
+read_only_style = "red"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+# ------------------------------------------------------------------------------------------
+# Git: branch, counts, and lines changed
+# ------------------------------------------------------------------------------------------
+[git_branch]
+symbol = "\ue0a0 "
+style = "bold purple"
+format = "[$symbol$branch(:$remote_branch)]($style) "
+
+# Every count has its own colour: red = problem, orange = unsaved work, green = ready to commit.
+[git_status]
+style = "orange"
+format = '([$all_status$ahead_behind]($style))'
+conflicted = "[=${count} ](bold red)"
+ahead = "[↑${count} ](teal)"
+behind = "[↓${count} ](teal)"
+diverged = "[↑${ahead_count}↓${behind_count} ](teal)"
+untracked = "[?${count} ](comment)"
+stashed = "[≡${count} ](comment)"
+modified = "[!${count} ](orange)"
+staged = "[+${count} ](green)"
+renamed = "[»${count} ](green)"
+deleted = "[✗${count} ](red)"
+
+# Lines added / removed since the last commit (hidden when there are none)
+[git_metrics]
+disabled = false
+added_style = "green"
+deleted_style = "red"
+format = '([+$added]($added_style) )([-$deleted]($deleted_style) )'
+
+# ------------------------------------------------------------------------------------------
+# Languages & DevOps (only inside matching projects)
+# ------------------------------------------------------------------------------------------
+[python]
+symbol = "\ue73c "
+style = "yellow"
+version_format = "${major}.${minor}"
+format = '[$symbol$version( \($virtualenv\))]($style) '
+
+[nodejs]
+symbol = "\ue718 "
+style = "green"
+version_format = "${major}"
+format = "[$symbol$version]($style) "
+
+[rust]
+symbol = "\ue7a8 "
+style = "orange"
+version_format = "${major}.${minor}"
+format = "[$symbol$version]($style) "
+
+[golang]
+symbol = "\ue627 "
+style = "cyan"
+version_format = "${major}.${minor}"
+format = "[$symbol$version]($style) "
+
+[docker_context]
+symbol = "\uf308 "
+style = "blue"
+format = "[$symbol$context]($style) "
+
+# Kubernetes is OFF by default in Starship; here it appears only in folders that look like k8s work.
+[kubernetes]
+disabled = false
+symbol = "\U000F10FE "
+style = "bold blue"
+format = '[$symbol$context( \($namespace\))]($style) '
+detect_files = ["kustomization.yaml", "Chart.yaml", "skaffold.yaml"]
+detect_folders = ["k8s", "kubernetes", "helm"]
+
+[terraform]
+symbol = "\U000F1062 "
+style = "bold purple"
+format = "[$symbol$workspace]($style) "
+
+# ------------------------------------------------------------------------------------------
+# Feedback
+# ------------------------------------------------------------------------------------------
+[cmd_duration]
+min_time = 2000
+style = "yellow"
+format = "[\uf252 $duration]($style) "
+
+[jobs]
+symbol = "\uf013 "
+style = "bold purple"
+symbol_threshold = 1
+number_threshold = 1
+format = "[$symbol$number]($style) "
+
+[status]
+disabled = false
+symbol = "\uf00d "
+style = "bold red"
+format = "[$symbol$status]($style) "
+map_symbol = false
+pipestatus = false
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold green)"

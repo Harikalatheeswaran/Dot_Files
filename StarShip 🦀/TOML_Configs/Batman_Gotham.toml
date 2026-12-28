@@ -1,0 +1,126 @@
+# ==========================================================================================
+# BATMAN GOTHAM (slanted powerline segments in the Batman: The Animated Series palette)
+# ------------------------------------------------------------------------------------------
+# Looks like (segments are coloured blocks with diagonal edges, colours not shown):
+#   ◢  ◤ ~\Projects\my-app ◤  main !1 +1 ◤  3.12  22 ◤ 4s ◤
+#   ❯
+#
+#   purple = start (bat icon)    blue   = folder            yellow = git (Bat-Signal)
+#   green  = languages           red    = slow or failed command
+#   Segments appear only when they have something to say, so a plain folder is just
+#   "bat + folder". Diagonal edges come from Powerline-Extra glyphs U+E0BA / U+E0BC.
+#
+# Needs a Nerd Font (icons are written as \uXXXX codes so copy-paste cannot break them).
+# Inspired by jpwhite3/starship-batman-powerline (MIT): same TAS colours, but this version
+# uses slanted edges, only shows segments that matter and uses text colours that reach
+# 4.5:1 contrast (the original light-grey-on-purple/green is about 3.7:1).
+# Install: copy this file to ~/.config/starship.toml (see StarShip_Setup.md).
+# ==========================================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "gotham"
+
+# Every module draws its own separator with `fg:prev_bg`, so a missing segment never leaves a gap.
+format = """
+[\ue0ba](fg:joker)[ \U000F0B5F ](bg:joker fg:white)$username[\ue0bc](fg:joker bg:cape)\
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$status\
+$cmd_duration\
+[\ue0bc](fg:prev_bg)
+$character"""
+
+continuation_prompt = "[∙](joker_light) "
+
+# Names come from the series: Joker purple, Cape blue, Bat-Signal yellow, Robin green, Alert crimson
+[palettes.gotham]
+joker       = "#805AD5"
+joker_light = "#9F7AEA"     # lighter purple for text on black
+cape        = "#0F3460"
+signal      = "#ECC94B"
+robin       = "#2F855A"
+crimson     = "#C53030"
+crimson_light = "#FC8181"   # lighter red for the error arrow on black (crimson is only 3.6:1 there)
+fog         = "#E2E8F0"
+dark        = "#1A1A2E"
+white       = "#FFFFFF"
+
+# The bat is always there; the user name joins it only over SSH or as admin (red when root)
+[username]
+show_always = false
+style_user = "bg:joker fg:white bold"
+style_root = "bg:crimson fg:white bold"
+format = "[$user ]($style)"
+
+[hostname]
+disabled = true
+
+[directory]
+style = "bg:cape fg:fog"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uf023"
+read_only_style = "bg:cape fg:signal"
+format = "[ $path]($style)[$read_only]($read_only_style)[ ]($style)"
+
+[git_branch]
+symbol = "\ue0a0 "
+style = "bg:signal fg:dark"
+format = "[\ue0bc](fg:prev_bg bg:signal)[ $symbol$branch ]($style)"
+
+[git_status]
+style = "bg:signal fg:dark bold"
+format = '([$all_status$ahead_behind ]($style))'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↑${ahead_count}↓${behind_count} "
+untracked = "?${count} "
+stashed = "≡${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "✗${count} "
+
+[python]
+symbol = "\ue73c "
+style = "bg:robin fg:white"
+version_format = "${major}.${minor}"
+format = "[\ue0bc](fg:prev_bg bg:robin)[ $symbol$version( \\($virtualenv\\)) ]($style)"
+
+[nodejs]
+symbol = "\ue718 "
+style = "bg:robin fg:white"
+version_format = "${major}"
+format = "[\ue0bc](fg:prev_bg bg:robin)[ $symbol$version ]($style)"
+
+[rust]
+symbol = "\ue7a8 "
+style = "bg:robin fg:white"
+version_format = "${major}.${minor}"
+format = "[\ue0bc](fg:prev_bg bg:robin)[ $symbol$version ]($style)"
+
+# Red segments only appear when something went wrong or took long
+[status]
+disabled = false
+symbol = "\uf00d "
+style = "bg:crimson fg:white bold"
+format = "[\ue0bc](fg:prev_bg bg:crimson)[ $symbol$status ]($style)"
+map_symbol = false
+pipestatus = false
+
+[cmd_duration]
+min_time = 2000
+style = "bg:crimson fg:white"
+format = "[\ue0bc](fg:prev_bg bg:crimson)[ \uf252 $duration ]($style)"
+
+[character]
+success_symbol = "[❯](bold joker_light)"
+error_symbol = "[❯](bold crimson_light)"
+vimcmd_symbol = "[❮](bold robin)"
